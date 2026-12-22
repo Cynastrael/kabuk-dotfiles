@@ -42,4 +42,11 @@ These are my personal settings, so read the scripts first. You will probably wan
 - The login screen (`home/.config/kabuk-greeter`): optional, replaces the greetd login command and keeps
   Noctalia's greeter as a fallback. Undo it with `sudo ~/.config/kabuk-greeter/install.sh uninstall`.
 
-The Hyprland and Noctalia settings started from the CachyOS defaults ([cachyos-hypr-noctalia](https://github.com/cachyos/cachyos-hypr-noctalia), GPL).
+## License
+
+The shell (`home/.config/quickshell/kabuk`), the login screen (`home/.config/kabuk-greeter`) and the scripts are
+under the [GNU GPL, version 3 or later](LICENSE).
+
+The settings in `home/.config/hypr`, `home/.config/noctalia` and `home/.config/kitty` started from the CachyOS defaults
+([cachyos-hypr-noctalia](https://github.com/cachyos/cachyos-hypr-noctalia), whose package is marked GPL-1.0-only)
+and stay under that project's license. The photos in the screenshots belong to their photographers.
