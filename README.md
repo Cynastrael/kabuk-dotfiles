@@ -5,9 +5,11 @@ Transparent bar, app launcher, control panel, notifications, wallpaper picker, p
 shortcut list, liquid glass taskbar, sound-reactive bars and a matching login screen.
 Colors come from the wallpaper through [Noctalia](https://noctalia.dev), which also handles the lock screen.
 
-![Desktop](screenshots/desktop.jpg)
+![Menus opening and colors following the wallpaper](screenshots/demo.gif)
 
 ## Screenshots
+
+![Desktop](screenshots/desktop.jpg)
 
 | Launcher | Control panel |
 |---|---|
@@ -17,7 +19,7 @@ Colors come from the wallpaper through [Noctalia](https://noctalia.dev), which a
 | **Power menu** | **Login screen** |
 | ![Power menu](screenshots/power.jpg) | ![Login screen](screenshots/login.jpg) |
 
-Wallpaper in the screenshots: Johannes Plenio, Unsplash.
+Wallpapers shown: Johannes Plenio, Ken Cheung and Daniel Leone, all on Unsplash.
 
 ## Files
 
