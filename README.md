@@ -1,5 +1,7 @@
 # Kabuk
 
+> 🤖 **Made by AI**: the code was written by Claude in [Claude Code](https://claude.com/claude-code), from my ideas and feedback.
+
 A custom desktop shell for Hyprland on CachyOS, made with [Quickshell](https://quickshell.org).
 Transparent bar, app launcher, control panel, notifications, wallpaper picker, power menu,
 shortcut list, liquid glass taskbar, sound-reactive bars and a matching login screen.
@@ -40,6 +42,4 @@ These are my personal settings, so read the scripts first. You will probably wan
 - The login screen (`home/.config/kabuk-greeter`): optional, replaces the greetd login command and keeps
   Noctalia's greeter as a fallback. Undo it with `sudo ~/.config/kabuk-greeter/install.sh uninstall`.
 
-The Hyprland and Noctalia settings started from the CachyOS defaults (`cachyos-hypr-noctalia`).
-
-Built with the help of [Claude Code](https://claude.com/claude-code).
+The Hyprland and Noctalia settings started from the CachyOS defaults ([cachyos-hypr-noctalia](https://github.com/cachyos/cachyos-hypr-noctalia), GPL).
