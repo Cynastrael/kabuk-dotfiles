@@ -1,0 +1,15 @@
+# Kabuk
+
+A custom desktop shell for Hyprland on CachyOS, made with [Quickshell](https://quickshell.org).
+Transparent bar, app launcher, control panel, notifications, wallpaper picker, power menu,
+shortcut list, liquid glass taskbar, sound-reactive bars and a matching login screen.
+Colors come from the wallpaper through [Noctalia](https://noctalia.dev), which also handles the lock screen.
+
+- `yedekle.sh`: copy the current settings here, commit and push
+- `geri-yukle.sh`: put them back on a fresh install (existing settings are moved, not deleted)
+- `dosyalar.txt`: what is included
+
+Wallpapers are not included, they belong to their makers:
+<https://github.com/apolloKapa/wallpapers>. Put them in `~/Pictures/Wallpapers`.
+
+`Super + K` lists every shortcut.

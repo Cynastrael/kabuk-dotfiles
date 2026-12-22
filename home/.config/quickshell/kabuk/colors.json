@@ -1,0 +1,11 @@
+{
+  "primary": "#ffb68f",
+  "primaryText": "#532201",
+  "secondary": "#e6beab",
+  "tertiary": "#cec991",
+  "surface": "#1a120d",
+  "text": "#f0dfd8",
+  "textDim": "#d7c2b9",
+  "outline": "#52443d",
+  "error": "#ffb4ab"
+}

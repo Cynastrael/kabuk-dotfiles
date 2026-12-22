@@ -1,0 +1,4 @@
+# Kendi shell'imizin (quickshell/kabuk) renkleri duvar kagidindan uretilir
+[theme.templates.user.kabuk]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/kabuk.json"
+output_path = "$XDG_CONFIG_HOME/quickshell/kabuk/colors.json"

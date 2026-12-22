@@ -1,0 +1,7 @@
+.config/quickshell/kabuk
+.config/kabuk-greeter
+.config/hypr
+.config/noctalia
+.config/kitty
+.local/state/noctalia/settings.toml
+.local/state/kabuk/taskbar.json

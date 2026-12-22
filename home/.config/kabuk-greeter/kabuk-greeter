@@ -1,0 +1,28 @@
+#!/bin/sh
+# Starts the kabuk login screen. If it can't start, crashes or hangs, Noctalia's login screen takes over.
+# (noctalia-greeter-compositor runs this in place of noctalia-greeter)
+ui="${KABUK_GREETER_UI:-/usr/local/share/kabuk-greeter}"
+backup="${KABUK_GREETER_BACKUP:-/usr/bin/noctalia-greeter}"
+run="${XDG_RUNTIME_DIR:-/tmp}"
+KABUK_GREETER_READY="$run/kabuk-greeter-ready.$$"
+export KABUK_GREETER_READY QT_QPA_PLATFORM=wayland QT_WAYLAND_DISABLE_WINDOWDECORATION=1 QS_DISABLE_CRASH_HANDLER=1
+export XDG_CACHE_HOME="$run/cache" XDG_STATE_HOME="$run/state"
+say() { logger -t kabuk-greeter "$1" 2>/dev/null; echo "kabuk-greeter: $1"; }
+rm -f "$KABUK_GREETER_READY"
+
+code=127
+if command -v qs >/dev/null 2>&1 && [ -r "$ui/shell.qml" ]; then
+    qs -p "$ui" &
+    pid=$!
+    n=0
+    while [ ! -e "$KABUK_GREETER_READY" ] && kill -0 "$pid" 2>/dev/null; do
+        n=$((n + 1))
+        if [ "$n" -gt 40 ]; then say "no window after 10 s, stopping it"; kill -9 "$pid"; break; fi
+        sleep 0.25
+    done
+    wait "$pid"; code=$?
+fi
+rm -f "$KABUK_GREETER_READY"
+[ "$code" -eq 0 ] && exit 0
+say "ended with code $code, starting the backup login screen"
+exec "$backup" "$@"
