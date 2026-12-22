@@ -5,6 +5,22 @@ Transparent bar, app launcher, control panel, notifications, wallpaper picker, p
 shortcut list, liquid glass taskbar, sound-reactive bars and a matching login screen.
 Colors come from the wallpaper through [Noctalia](https://noctalia.dev), which also handles the lock screen.
 
+![Desktop](screenshots/desktop.jpg)
+
+## Screenshots
+
+| Launcher | Control panel |
+|---|---|
+| ![Launcher](screenshots/launcher.jpg) | ![Control panel](screenshots/panel.jpg) |
+| **Wallpaper picker** | **Keyboard shortcuts** |
+| ![Wallpaper picker](screenshots/wallpaper.jpg) | ![Keyboard shortcuts](screenshots/shortcuts.jpg) |
+| **Power menu** | **Login screen** |
+| ![Power menu](screenshots/power.jpg) | ![Login screen](screenshots/login.jpg) |
+
+Wallpaper in the screenshots: Johannes Plenio, Unsplash.
+
+## Files
+
 - `yedekle.sh`: copy the current settings here, commit and push
 - `geri-yukle.sh`: put them back on a fresh install (existing settings are moved, not deleted)
 - `dosyalar.txt`: what is included
