@@ -31,3 +31,15 @@ Wallpapers are not included, they belong to their makers:
 <https://github.com/apolloKapa/wallpapers>. Put them in `~/Pictures/Wallpapers`.
 
 `Super + K` lists every shortcut.
+
+## Before you use it
+
+These are my personal settings, so read the scripts first. You will probably want to change:
+
+- `home/.config/hypr/config/monitors.lua`: set for a 2560x1440 screen at 240 Hz
+- The login screen (`home/.config/kabuk-greeter`): optional, replaces the greetd login command and keeps
+  Noctalia's greeter as a fallback. Undo it with `sudo ~/.config/kabuk-greeter/install.sh uninstall`.
+
+The Hyprland and Noctalia settings started from the CachyOS defaults (`cachyos-hypr-noctalia`).
+
+Built with the help of [Claude Code](https://claude.com/claude-code).
